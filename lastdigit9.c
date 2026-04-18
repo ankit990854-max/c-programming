@@ -1,3 +1,5 @@
+//9. Write a program that accepts four digit number from user and calculate the sum 
+// of first and last digit. 
 #include <stdio.h>
 
 int main()

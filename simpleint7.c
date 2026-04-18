@@ -1,26 +1,23 @@
-
+// 6. Write a program to calculate Simple Interest ?
 #include <stdio.h>
 
-int main(){
-    float p,r,t,si;
+int main()
+{
+    float p, r, t, si;
 
     printf("Enter principal values");
-    scanf("%f",&p);
+    scanf("%f", &p);
 
-        printf("Enter rate of intrest");
-    scanf("%f",&r);
+    printf("Enter rate of intrest");
+    scanf("%f", &r);
 
-        printf("Enter tenure");
+    printf("Enter tenure");
 
-    scanf("%f",&t);
+    scanf("%f", &t);
 
-    si= p*r*t/100;
+    si = p * r * t / 100;
 
-    printf("simple intrest is%.2f",si);
+    printf("simple intrest is%.2f", si);
 
-    printf("\ntotal amount is %.2f",p+si);
-
-
-
-
+    printf("\ntotal amount is %.2f", p + si);
 }

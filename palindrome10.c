@@ -1,3 +1,5 @@
+//  Write a program that accepts a three digit number from user and check
+// whether it is palindrome or not?
 #include <stdio.h>
 
 int main()
@@ -7,7 +9,7 @@ int main()
     scanf("%d", &n);
     c = n;
     {
-        while (n > 0);
+        while (n > 0)
         {
             r = n % 10;
             sum = r + (sum * 10);
